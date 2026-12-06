@@ -1,4 +1,4 @@
-[![arckhe-ebook-maker — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ebook-maker/)
+[![arckhe-ebook-maker — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ebook-maker/guia/)
 
 # eBook Maker
 
